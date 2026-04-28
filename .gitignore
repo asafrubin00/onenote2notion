@@ -1,0 +1,9 @@
+.env
+cache/
+media/
+debug_page.html
+__pycache__/
+*.py[cod]
+
+.env
+cache/
